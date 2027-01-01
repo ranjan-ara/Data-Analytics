@@ -1,0 +1,1 @@
+SELECT * FROM Artist LIMIT 5;
